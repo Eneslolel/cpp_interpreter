@@ -1,0 +1,3 @@
+java -jar build\cpp-interpreter.jar tests\pos\GOLD01_basics.cpp
+java -jar build\cpp-interpreter.jar tests\pos\GOLD03_classes_dispatch.cpp
+java -jar build\cpp-interpreter.jar tests\neg\N01_redeclaration.cpp
